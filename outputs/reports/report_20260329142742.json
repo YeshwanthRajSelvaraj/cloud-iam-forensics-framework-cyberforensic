@@ -1,0 +1,116 @@
+{
+    "report_id": "report_20260329142742",
+    "generated_at": "2026-03-29T14:27:42.435711Z",
+    "evidence_integrity": {
+        "status": "secure",
+        "details": [
+            {
+                "file": "aws_cloudtrail.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "azure_activity.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "gcp_audit.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "ingested_logs.csv",
+                "status": "INTACT"
+            }
+        ]
+    },
+    "risk_assessment": {
+        "numeric_score": 28,
+        "risk_level": "HIGH",
+        "contributing_factors": {
+            "anomaly_count": 4,
+            "violation_count": 4,
+            "threat_count": 0
+        }
+    },
+    "policy_violations": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        }
+    ],
+    "anomalies": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "action": "POST",
+            "time": "2015-01-13 07:59:03.214000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "action": "GET",
+            "time": "2015-01-13 07:58:53.213000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "action": "DescribeTrails",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        }
+    ],
+    "threats_mitre": [],
+    "graph_insights": {
+        "escalation_paths": [
+            "Escalation path found: system can access '*'",
+            "Escalation path found: alice can access '*'",
+            "Escalation path found: frank can access '*'",
+            "Escalation path found: 123456789012 can access '*'"
+        ],
+        "central_nodes": [
+            [
+                "None",
+                10
+            ],
+            [
+                "system",
+                1
+            ],
+            [
+                "Government",
+                1
+            ]
+        ]
+    },
+    "timeline": [
+        {
+            "event_id": "87523b9c-0ad1-456e-8a15-a5e72fcdc541",
+            "timestamp": 

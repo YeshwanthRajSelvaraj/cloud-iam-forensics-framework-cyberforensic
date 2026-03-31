@@ -1,0 +1,49 @@
+{
+  "messageType": "DATA_MESSAGE",
+  "owner": "123456789012",
+  "logGroup": "CloudTrail",
+  "logStream": "sample",
+  "logEvents": [
+    {
+      "id": "e1",
+      "timestamp": "1760000000000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:12:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.10\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e1\"}"
+    },
+    {
+      "id": "e2",
+      "timestamp": "1760000005000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:13:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.11\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e2\"}"
+    },
+    {
+      "id": "e3",
+      "timestamp": "1760000010000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:14:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.12\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e3\"}"
+    },
+    {
+      "id": "e4",
+      "timestamp": "1760000015000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:15:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.13\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e4\"}"
+    },
+    {
+      "id": "e5",
+      "timestamp": "1760000020000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:16:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.14\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e5\"}"
+    },
+    {
+      "id": "e6",
+      "timestamp": "1760000025000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"alice\"},\"eventTime\":\"2026-03-29T03:17:10Z\",\"eventSource\":\"signin.amazonaws.com\",\"eventName\":\"ConsoleLogin\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"10.0.0.15\",\"userAgent\":\"Mozilla\",\"errorCode\":\"FailedAuthentication\",\"eventID\":\"e6\"}"
+    },
+    {
+      "id": "p1",
+      "timestamp": "1760000100000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"bob\"},\"eventTime\":\"2026-03-29T12:40:00Z\",\"eventSource\":\"iam.amazonaws.com\",\"eventName\":\"AttachUserPolicy\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"203.0.113.50\",\"userAgent\":\"console.amazonaws.com\",\"requestParameters\":{\"policyArn\":\"arn:aws:iam::aws:policy/AdministratorAccess\"},\"eventID\":\"p1\"}"
+    },
+    {
+      "id": "p2",
+      "timestamp": "1760000110000",
+      "message": "{\"eventVersion\":\"1.08\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"bob\"},\"eventTime\":\"2026-03-29T12:41:00Z\",\"eventSource\":\"iam.amazonaws.com\",\"eventName\":\"CreateRole\",\"awsRegion\":\"us-east-1\",\"sourceIPAddress\":\"203.0.113.50\",\"userAgent\":\"console.amazonaws.com\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::123456789012:role/TempAdminRole\"},\"eventID\":\"p2\"}"
+    }
+  ]
+}
+

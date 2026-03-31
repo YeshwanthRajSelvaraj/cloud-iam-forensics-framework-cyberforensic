@@ -1,0 +1,501 @@
+Issue_Type,Severity,Region,Sector,Mitigation,Framework
+Unauthorized Access,Medium,Asia,Retail,None,HIPAA
+Data Leakage,Medium,Asia,Finance,Access Controls,CCPA
+Data Breach,High,Asia,Retail,Encryption,GDPR
+Unauthorized Access,Medium,Europe,Government,Access Controls,GDPR
+Unauthorized Access,Low,South America,Government,Audit Logs,ISO 27001
+Data Leakage,Medium,Africa,Healthcare,Audit Logs,None
+Data Breach,High,North America,Retail,Audit Logs,CCPA
+Data Breach,Medium,South America,Technology,None,None
+Unauthorized Access,Medium,Asia,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,South America,Retail,Audit Logs,GDPR
+Unauthorized Access,Medium,Africa,Retail,Encryption,None
+Unauthorized Access,High,North America,Healthcare,Audit Logs,None
+Unauthorized Access,Low,North America,Government,Audit Logs,GDPR
+Unauthorized Access,Medium,Africa,Retail,Audit Logs,CCPA
+Data Leakage,High,Africa,Government,None,GDPR
+Data Breach,High,Asia,Healthcare,Encryption,None
+Data Leakage,Medium,North America,Government,Access Controls,CCPA
+Data Leakage,High,South America,Finance,Encryption,CCPA
+Data Leakage,Medium,Europe,Technology,Access Controls,GDPR
+Unauthorized Access,Medium,Europe,Retail,None,None
+Regulatory Non-Compliance,High,Africa,Technology,None,ISO 27001
+Data Breach,High,Asia,Government,None,None
+Regulatory Non-Compliance,High,Europe,Retail,None,HIPAA
+Data Leakage,High,North America,Government,Access Controls,ISO 27001
+Data Leakage,Medium,Africa,Finance,Audit Logs,CCPA
+Regulatory Non-Compliance,Medium,South America,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,High,Africa,Retail,Encryption,CCPA
+Regulatory Non-Compliance,Medium,South America,Finance,None,CCPA
+Data Leakage,High,Africa,Finance,None,ISO 27001
+Data Leakage,High,Africa,Retail,Encryption,CCPA
+Data Breach,High,Africa,Government,Access Controls,CCPA
+Data Breach,Medium,South America,Finance,Audit Logs,HIPAA
+Data Leakage,Medium,South America,Technology,Audit Logs,None
+Regulatory Non-Compliance,Low,Africa,Finance,Encryption,None
+Regulatory Non-Compliance,Medium,Europe,Government,Audit Logs,HIPAA
+Data Breach,Low,Asia,Government,Access Controls,ISO 27001
+Data Leakage,Medium,Asia,Technology,Access Controls,GDPR
+Data Breach,Medium,Asia,Finance,Encryption,GDPR
+Data Breach,Medium,South America,Government,Access Controls,GDPR
+Unauthorized Access,Medium,South America,Retail,None,HIPAA
+Unauthorized Access,Low,Europe,Healthcare,Encryption,HIPAA
+Unauthorized Access,Low,Asia,Healthcare,Access Controls,CCPA
+Regulatory Non-Compliance,High,Asia,Healthcare,Encryption,GDPR
+Data Leakage,Medium,Africa,Finance,Audit Logs,ISO 27001
+Data Leakage,Low,South America,Technology,Access Controls,ISO 27001
+Data Leakage,Medium,Asia,Government,None,GDPR
+Data Leakage,High,Europe,Retail,Access Controls,GDPR
+Unauthorized Access,Medium,Europe,Retail,Encryption,GDPR
+Regulatory Non-Compliance,Medium,Asia,Finance,Encryption,HIPAA
+Regulatory Non-Compliance,Low,South America,Healthcare,Access Controls,HIPAA
+Unauthorized Access,Low,Europe,Finance,None,HIPAA
+Regulatory Non-Compliance,Medium,Africa,Technology,None,None
+Unauthorized Access,Medium,Europe,Technology,None,ISO 27001
+Data Leakage,Medium,North America,Government,Encryption,ISO 27001
+Unauthorized Access,High,North America,Government,Access Controls,CCPA
+Data Leakage,High,South America,Technology,Audit Logs,HIPAA
+Data Leakage,Medium,Asia,Technology,Encryption,None
+Data Breach,Medium,South America,Technology,None,None
+Unauthorized Access,High,South America,Finance,Access Controls,ISO 27001
+Data Breach,Medium,South America,Technology,None,HIPAA
+Unauthorized Access,Medium,South America,Retail,Audit Logs,CCPA
+Unauthorized Access,Low,Africa,Healthcare,None,HIPAA
+Data Breach,Low,Africa,Technology,None,GDPR
+Data Breach,High,Europe,Healthcare,Audit Logs,HIPAA
+Unauthorized Access,High,North America,Finance,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,South America,Healthcare,Encryption,GDPR
+Data Leakage,Medium,Europe,Finance,Access Controls,CCPA
+Data Breach,Low,North America,Retail,Audit Logs,ISO 27001
+Data Leakage,Low,Asia,Finance,None,HIPAA
+Regulatory Non-Compliance,Medium,Africa,Finance,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,North America,Government,Encryption,HIPAA
+Regulatory Non-Compliance,High,Asia,Technology,Audit Logs,ISO 27001
+Data Breach,Medium,North America,Technology,Access Controls,ISO 27001
+Regulatory Non-Compliance,Medium,Africa,Retail,Encryption,None
+Data Breach,High,Africa,Retail,Audit Logs,ISO 27001
+Regulatory Non-Compliance,High,Europe,Technology,Encryption,CCPA
+Data Leakage,Medium,South America,Government,Audit Logs,GDPR
+Data Leakage,Medium,North America,Technology,None,None
+Unauthorized Access,Medium,North America,Government,Access Controls,CCPA
+Data Leakage,Medium,Asia,Retail,Encryption,HIPAA
+Unauthorized Access,Medium,Africa,Healthcare,Audit Logs,GDPR
+Data Leakage,High,North America,Retail,Encryption,ISO 27001
+Data Breach,Low,Africa,Retail,Encryption,GDPR
+Data Leakage,Low,North America,Finance,Access Controls,HIPAA
+Unauthorized Access,Low,Europe,Finance,None,None
+Unauthorized Access,Low,South America,Finance,Encryption,None
+Regulatory Non-Compliance,High,North America,Finance,Audit Logs,None
+Data Breach,High,Africa,Government,Audit Logs,ISO 27001
+Data Leakage,Medium,Europe,Technology,None,CCPA
+Regulatory Non-Compliance,Low,North America,Healthcare,Audit Logs,CCPA
+Data Leakage,Medium,Asia,Retail,None,GDPR
+Data Leakage,Medium,South America,Government,Audit Logs,ISO 27001
+Regulatory Non-Compliance,Low,North America,Healthcare,Access Controls,None
+Regulatory Non-Compliance,Medium,Europe,Government,Encryption,None
+Regulatory Non-Compliance,Medium,Asia,Government,Access Controls,HIPAA
+Regulatory Non-Compliance,Medium,Europe,Retail,Encryption,HIPAA
+Regulatory Non-Compliance,Medium,Europe,Technology,Encryption,None
+Data Leakage,Low,Asia,Finance,Encryption,None
+Regulatory Non-Compliance,Medium,Europe,Technology,Access Controls,ISO 27001
+Data Breach,Medium,Asia,Retail,Encryption,CCPA
+Unauthorized Access,Medium,North America,Retail,Access Controls,HIPAA
+Regulatory Non-Compliance,High,Asia,Retail,None,CCPA
+Regulatory Non-Compliance,Medium,Asia,Healthcare,Audit Logs,ISO 27001
+Data Leakage,Low,South America,Technology,Audit Logs,None
+Regulatory Non-Compliance,Low,Asia,Technology,Encryption,CCPA
+Regulatory Non-Compliance,Medium,Asia,Government,Access Controls,None
+Regulatory Non-Compliance,Low,North America,Government,Audit Logs,None
+Data Leakage,Medium,South America,Government,Access Controls,GDPR
+Regulatory Non-Compliance,High,Africa,Retail,Access Controls,CCPA
+Unauthorized Access,Medium,North America,Technology,Encryption,CCPA
+Data Leakage,Medium,North America,Retail,Audit Logs,None
+Unauthorized Access,Medium,Africa,Healthcare,Encryption,ISO 27001
+Data Leakage,Medium,Asia,Government,Encryption,GDPR
+Regulatory Non-Compliance,Medium,Europe,Retail,Audit Logs,None
+Unauthorized Access,High,South America,Retail,Audit Logs,HIPAA
+Data Leakage,Medium,Europe,Healthcare,None,HIPAA
+Data Breach,High,Africa,Finance,None,GDPR
+Regulatory Non-Compliance,High,North America,Technology,Access Controls,ISO 27001
+Data Leakage,Low,North America,Finance,Audit Logs,None
+Data Breach,Low,South America,Government,None,CCPA
+Data Leakage,Low,North America,Retail,Access Controls,GDPR
+Data Breach,Low,North America,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,South America,Healthcare,Access Controls,CCPA
+Unauthorized Access,Medium,South America,Technology,None,HIPAA
+Data Breach,Low,Africa,Finance,Audit Logs,HIPAA
+Data Leakage,Medium,North America,Technology,Encryption,CCPA
+Regulatory Non-Compliance,High,North America,Retail,Access Controls,GDPR
+Data Breach,Low,Africa,Technology,None,HIPAA
+Data Leakage,High,Asia,Healthcare,None,None
+Data Leakage,Medium,Asia,Healthcare,Encryption,CCPA
+Data Leakage,Low,Asia,Government,Encryption,CCPA
+Data Breach,Medium,Africa,Government,None,HIPAA
+Data Breach,Medium,North America,Retail,Audit Logs,GDPR
+Data Breach,High,Africa,Finance,Encryption,None
+Unauthorized Access,High,Africa,Technology,None,GDPR
+Data Breach,High,Asia,Retail,Encryption,ISO 27001
+Data Breach,Medium,Europe,Government,Audit Logs,ISO 27001
+Data Breach,Low,North America,Technology,Access Controls,HIPAA
+Unauthorized Access,High,Asia,Government,Encryption,HIPAA
+Data Breach,High,Europe,Technology,Audit Logs,HIPAA
+Data Leakage,High,Europe,Finance,None,ISO 27001
+Data Breach,Medium,South America,Retail,Encryption,GDPR
+Data Leakage,Medium,North America,Technology,Encryption,GDPR
+Data Leakage,High,Europe,Healthcare,None,HIPAA
+Data Leakage,Medium,Asia,Healthcare,Access Controls,None
+Unauthorized Access,High,South America,Technology,None,GDPR
+Unauthorized Access,High,North America,Technology,Encryption,ISO 27001
+Unauthorized Access,Medium,Africa,Technology,None,CCPA
+Data Breach,High,Asia,Healthcare,Audit Logs,CCPA
+Data Leakage,High,Europe,Healthcare,None,CCPA
+Unauthorized Access,Low,Europe,Technology,Encryption,None
+Unauthorized Access,High,Asia,Government,None,HIPAA
+Data Breach,Medium,Europe,Government,Access Controls,ISO 27001
+Unauthorized Access,High,South America,Finance,None,None
+Data Breach,Medium,North America,Retail,Access Controls,ISO 27001
+Regulatory Non-Compliance,High,South America,Government,Audit Logs,ISO 27001
+Unauthorized Access,Medium,Europe,Healthcare,Access Controls,HIPAA
+Regulatory Non-Compliance,Low,Africa,Government,None,CCPA
+Data Breach,High,North America,Finance,Encryption,HIPAA
+Data Leakage,Low,North America,Finance,Access Controls,None
+Unauthorized Access,Medium,Asia,Retail,Audit Logs,None
+Data Breach,High,Asia,Government,Access Controls,None
+Data Leakage,High,Africa,Healthcare,Access Controls,HIPAA
+Data Leakage,Medium,North America,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,Medium,Africa,Technology,Audit Logs,ISO 27001
+Data Breach,Medium,Asia,Healthcare,None,GDPR
+Data Leakage,Medium,Asia,Retail,Access Controls,None
+Unauthorized Access,Medium,North America,Retail,Access Controls,ISO 27001
+Unauthorized Access,Medium,South America,Healthcare,Encryption,GDPR
+Regulatory Non-Compliance,High,Europe,Healthcare,Audit Logs,ISO 27001
+Data Leakage,High,Asia,Technology,Access Controls,None
+Data Breach,High,Asia,Healthcare,Audit Logs,CCPA
+Unauthorized Access,Low,South America,Technology,Access Controls,None
+Data Leakage,Medium,South America,Technology,None,HIPAA
+Data Leakage,Low,Africa,Healthcare,None,ISO 27001
+Regulatory Non-Compliance,Medium,Africa,Finance,Access Controls,ISO 27001
+Unauthorized Access,Medium,Europe,Finance,None,HIPAA
+Unauthorized Access,High,Europe,Technology,Access Controls,HIPAA
+Data Breach,Medium,North America,Healthcare,None,CCPA
+Unauthorized Access,Low,Africa,Finance,Encryption,ISO 27001
+Data Breach,Low,Asia,Healthcare,Encryption,ISO 27001
+Unauthorized Access,High,Africa,Healthcare,Encryption,CCPA
+Regulatory Non-Compliance,Medium,Asia,Healthcare,Audit Logs,GDPR
+Unauthorized Access,Low,South America,Government,Audit Logs,CCPA
+Data Breach,Low,Africa,Healthcare,Encryption,None
+Data Breach,High,South America,Government,Audit Logs,ISO 27001
+Regulatory Non-Compliance,Low,Europe,Technology,None,HIPAA
+Unauthorized Access,High,Europe,Finance,Access Controls,None
+Unauthorized Access,High,North America,Finance,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,Africa,Finance,Access Controls,CCPA
+Unauthorized Access,Low,South America,Finance,Encryption,None
+Unauthorized Access,High,Asia,Finance,Audit Logs,ISO 27001
+Data Breach,Medium,Europe,Finance,None,GDPR
+Unauthorized Access,Medium,Europe,Finance,None,GDPR
+Unauthorized Access,High,Asia,Technology,Encryption,HIPAA
+Regulatory Non-Compliance,High,South America,Healthcare,None,ISO 27001
+Regulatory Non-Compliance,High,South America,Retail,None,GDPR
+Data Leakage,High,Africa,Government,None,CCPA
+Data Breach,Medium,Africa,Retail,None,ISO 27001
+Unauthorized Access,Low,North America,Retail,Audit Logs,CCPA
+Unauthorized Access,High,Europe,Healthcare,None,CCPA
+Data Leakage,Medium,Africa,Healthcare,Access Controls,GDPR
+Unauthorized Access,Medium,South America,Healthcare,Encryption,ISO 27001
+Data Breach,High,Asia,Finance,Audit Logs,None
+Data Leakage,Low,South America,Technology,None,GDPR
+Data Breach,Medium,Europe,Finance,Audit Logs,GDPR
+Data Leakage,Low,South America,Technology,None,ISO 27001
+Data Leakage,Medium,North America,Technology,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,Europe,Retail,Encryption,CCPA
+Data Breach,Low,Asia,Retail,None,ISO 27001
+Unauthorized Access,Low,North America,Technology,None,CCPA
+Unauthorized Access,Medium,Europe,Technology,None,GDPR
+Data Breach,High,Asia,Finance,None,HIPAA
+Unauthorized Access,Medium,North America,Finance,Encryption,None
+Unauthorized Access,High,North America,Retail,Encryption,GDPR
+Data Breach,Medium,Europe,Healthcare,Access Controls,ISO 27001
+Data Leakage,Medium,Africa,Technology,Encryption,None
+Data Breach,High,North America,Finance,None,HIPAA
+Data Leakage,Medium,North America,Retail,Access Controls,HIPAA
+Unauthorized Access,High,Asia,Finance,Access Controls,CCPA
+Unauthorized Access,Low,South America,Technology,Access Controls,None
+Unauthorized Access,High,Europe,Technology,None,CCPA
+Regulatory Non-Compliance,Low,Europe,Government,Audit Logs,GDPR
+Data Leakage,High,Africa,Healthcare,None,None
+Regulatory Non-Compliance,Medium,Africa,Government,Encryption,GDPR
+Regulatory Non-Compliance,High,Europe,Retail,Encryption,CCPA
+Data Breach,Low,Africa,Finance,None,None
+Regulatory Non-Compliance,Medium,Asia,Retail,None,CCPA
+Data Breach,High,Europe,Technology,Access Controls,None
+Data Breach,Medium,Africa,Government,None,CCPA
+Regulatory Non-Compliance,Medium,Europe,Government,Access Controls,HIPAA
+Data Leakage,Medium,South America,Government,Encryption,CCPA
+Data Leakage,Medium,North America,Retail,Access Controls,HIPAA
+Data Leakage,Medium,Europe,Technology,None,CCPA
+Data Leakage,Medium,North America,Finance,Encryption,None
+Data Leakage,High,Africa,Finance,Audit Logs,None
+Regulatory Non-Compliance,Low,North America,Retail,Access Controls,None
+Regulatory Non-Compliance,Medium,Europe,Government,Encryption,ISO 27001
+Unauthorized Access,High,South America,Healthcare,Access Controls,GDPR
+Data Leakage,High,Africa,Retail,Encryption,None
+Regulatory Non-Compliance,Medium,Europe,Retail,Encryption,HIPAA
+Unauthorized Access,Medium,Africa,Technology,Access Controls,None
+Data Leakage,Medium,Asia,Finance,Audit Logs,ISO 27001
+Data Breach,Low,North America,Retail,Encryption,HIPAA
+Unauthorized Access,Medium,Asia,Retail,Encryption,ISO 27001
+Regulatory Non-Compliance,Medium,Europe,Government,Encryption,HIPAA
+Data Breach,Medium,South America,Government,Audit Logs,CCPA
+Data Breach,Low,Africa,Healthcare,Audit Logs,GDPR
+Data Breach,High,North America,Technology,None,GDPR
+Unauthorized Access,High,Africa,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,Medium,Europe,Government,Audit Logs,GDPR
+Data Breach,Medium,Africa,Finance,Access Controls,ISO 27001
+Data Leakage,Medium,North America,Government,None,ISO 27001
+Data Breach,High,Europe,Technology,Access Controls,ISO 27001
+Data Breach,Medium,Africa,Government,Audit Logs,GDPR
+Unauthorized Access,Low,South America,Technology,Access Controls,ISO 27001
+Unauthorized Access,High,Europe,Technology,Audit Logs,GDPR
+Regulatory Non-Compliance,High,Europe,Technology,Access Controls,ISO 27001
+Data Leakage,High,South America,Technology,Audit Logs,None
+Unauthorized Access,High,Asia,Technology,Audit Logs,ISO 27001
+Data Breach,Medium,North America,Finance,Access Controls,HIPAA
+Regulatory Non-Compliance,Medium,Asia,Healthcare,None,ISO 27001
+Data Breach,High,Africa,Retail,Encryption,CCPA
+Data Breach,High,South America,Healthcare,None,ISO 27001
+Unauthorized Access,Low,Asia,Technology,Access Controls,HIPAA
+Regulatory Non-Compliance,Low,Europe,Finance,None,HIPAA
+Data Leakage,Medium,Africa,Government,Audit Logs,GDPR
+Data Leakage,High,Africa,Finance,Encryption,None
+Unauthorized Access,High,Asia,Technology,Access Controls,ISO 27001
+Unauthorized Access,Low,Asia,Finance,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,South America,Finance,Access Controls,None
+Data Leakage,Medium,North America,Technology,Encryption,ISO 27001
+Data Leakage,High,Asia,Finance,Audit Logs,CCPA
+Data Leakage,High,Asia,Retail,Access Controls,ISO 27001
+Data Breach,High,Europe,Retail,None,HIPAA
+Data Leakage,Medium,Africa,Finance,Access Controls,HIPAA
+Data Breach,Medium,North America,Government,Access Controls,CCPA
+Regulatory Non-Compliance,Medium,Europe,Technology,Access Controls,GDPR
+Data Breach,Low,South America,Retail,Access Controls,None
+Regulatory Non-Compliance,High,South America,Government,Audit Logs,ISO 27001
+Data Leakage,High,Asia,Finance,None,HIPAA
+Data Leakage,High,Asia,Government,Audit Logs,GDPR
+Regulatory Non-Compliance,High,South America,Healthcare,None,CCPA
+Unauthorized Access,Medium,Asia,Retail,Access Controls,HIPAA
+Regulatory Non-Compliance,High,North America,Finance,Encryption,CCPA
+Unauthorized Access,High,Asia,Technology,Audit Logs,ISO 27001
+Data Breach,High,Africa,Finance,Encryption,None
+Data Breach,Medium,Asia,Technology,Audit Logs,HIPAA
+Data Breach,Medium,Europe,Finance,Access Controls,HIPAA
+Data Leakage,Low,North America,Government,Audit Logs,ISO 27001
+Data Breach,High,Europe,Government,Access Controls,GDPR
+Unauthorized Access,Medium,Europe,Government,Audit Logs,None
+Data Breach,Medium,Africa,Healthcare,Access Controls,HIPAA
+Regulatory Non-Compliance,Medium,North America,Technology,Access Controls,None
+Regulatory Non-Compliance,Medium,North America,Government,None,HIPAA
+Data Leakage,Medium,North America,Healthcare,Access Controls,None
+Regulatory Non-Compliance,Low,North America,Technology,None,CCPA
+Unauthorized Access,Medium,North America,Finance,Access Controls,HIPAA
+Data Breach,Medium,Africa,Healthcare,Encryption,None
+Data Leakage,High,Asia,Retail,Access Controls,GDPR
+Data Breach,Medium,Europe,Healthcare,Encryption,CCPA
+Data Breach,High,North America,Healthcare,Encryption,CCPA
+Unauthorized Access,Medium,Asia,Technology,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,Asia,Finance,Encryption,None
+Regulatory Non-Compliance,High,Europe,Retail,None,ISO 27001
+Data Breach,Medium,Africa,Government,Audit Logs,GDPR
+Data Leakage,Low,South America,Government,Access Controls,None
+Regulatory Non-Compliance,Low,South America,Healthcare,Encryption,GDPR
+Data Leakage,High,Asia,Technology,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,Europe,Technology,None,HIPAA
+Data Leakage,High,South America,Government,Access Controls,None
+Unauthorized Access,Medium,Asia,Retail,Access Controls,ISO 27001
+Data Leakage,Low,Africa,Finance,Encryption,HIPAA
+Unauthorized Access,Low,South America,Retail,None,GDPR
+Unauthorized Access,Medium,Asia,Finance,Audit Logs,GDPR
+Data Leakage,Medium,Asia,Government,Audit Logs,GDPR
+Unauthorized Access,Medium,North America,Finance,Encryption,None
+Data Breach,Medium,Africa,Technology,Access Controls,None
+Unauthorized Access,High,North America,Healthcare,Encryption,HIPAA
+Regulatory Non-Compliance,Medium,Europe,Healthcare,Encryption,ISO 27001
+Data Leakage,Medium,North America,Government,Encryption,HIPAA
+Data Breach,High,North America,Technology,Access Controls,CCPA
+Data Leakage,Medium,South America,Retail,None,GDPR
+Regulatory Non-Compliance,Medium,Asia,Technology,Encryption,GDPR
+Regulatory Non-Compliance,High,Africa,Healthcare,Access Controls,GDPR
+Regulatory Non-Compliance,High,North America,Healthcare,None,HIPAA
+Unauthorized Access,Low,Africa,Technology,Encryption,HIPAA
+Unauthorized Access,High,North America,Technology,Audit Logs,GDPR
+Data Leakage,Medium,Europe,Healthcare,None,HIPAA
+Data Leakage,Medium,North America,Retail,Encryption,None
+Data Breach,Medium,South America,Government,None,None
+Data Breach,High,Asia,Government,None,HIPAA
+Data Leakage,Medium,Europe,Technology,None,GDPR
+Unauthorized Access,Medium,North America,Government,None,HIPAA
+Regulatory Non-Compliance,Medium,Africa,Healthcare,None,HIPAA
+Data Leakage,Medium,Europe,Healthcare,None,HIPAA
+Data Breach,Low,Europe,Technology,Encryption,CCPA
+Unauthorized Access,Low,North America,Technology,Audit Logs,None
+Data Leakage,Low,Europe,Technology,Access Controls,ISO 27001
+Data Leakage,Low,Africa,Retail,None,ISO 27001
+Unauthorized Access,Low,Europe,Government,Access Controls,CCPA
+Data Leakage,Medium,Africa,Technology,Encryption,HIPAA
+Unauthorized Access,Low,North America,Finance,None,CCPA
+Regulatory Non-Compliance,Medium,Asia,Finance,Audit Logs,CCPA
+Unauthorized Access,High,Europe,Healthcare,Access Controls,GDPR
+Unauthorized Access,Medium,Asia,Government,None,None
+Unauthorized Access,Medium,Africa,Technology,Encryption,ISO 27001
+Data Leakage,Low,Europe,Finance,Audit Logs,HIPAA
+Data Leakage,Low,South America,Government,Access Controls,ISO 27001
+Unauthorized Access,Low,Asia,Healthcare,Access Controls,ISO 27001
+Data Leakage,Low,Europe,Retail,None,None
+Data Breach,Medium,Asia,Government,Audit Logs,ISO 27001
+Data Breach,Low,Europe,Government,Audit Logs,ISO 27001
+Data Leakage,Low,North America,Retail,Audit Logs,CCPA
+Data Leakage,Low,Asia,Government,Audit Logs,None
+Unauthorized Access,Medium,South America,Healthcare,Encryption,GDPR
+Regulatory Non-Compliance,Medium,South America,Healthcare,Audit Logs,HIPAA
+Data Leakage,Medium,Africa,Retail,Access Controls,ISO 27001
+Data Breach,Medium,Europe,Technology,Access Controls,HIPAA
+Unauthorized Access,Medium,Asia,Finance,Encryption,GDPR
+Data Leakage,Low,Africa,Technology,Access Controls,HIPAA
+Data Breach,High,Asia,Government,Access Controls,GDPR
+Data Breach,Medium,Europe,Finance,Audit Logs,CCPA
+Regulatory Non-Compliance,Low,South America,Retail,Access Controls,ISO 27001
+Unauthorized Access,High,North America,Retail,Encryption,GDPR
+Unauthorized Access,High,South America,Finance,Audit Logs,HIPAA
+Regulatory Non-Compliance,Low,Africa,Healthcare,None,ISO 27001
+Regulatory Non-Compliance,Medium,North America,Finance,Audit Logs,CCPA
+Unauthorized Access,High,Africa,Government,Encryption,ISO 27001
+Unauthorized Access,High,Europe,Healthcare,Audit Logs,GDPR
+Data Leakage,Low,North America,Retail,Audit Logs,CCPA
+Data Leakage,Medium,Africa,Finance,Encryption,HIPAA
+Regulatory Non-Compliance,Medium,Europe,Technology,Audit Logs,CCPA
+Data Leakage,Medium,South America,Technology,Encryption,CCPA
+Data Breach,Medium,Europe,Government,Encryption,None
+Data Leakage,Medium,Asia,Technology,None,CCPA
+Data Leakage,Medium,Europe,Finance,Access Controls,CCPA
+Data Breach,High,Europe,Finance,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,Asia,Technology,Audit Logs,HIPAA
+Data Breach,Medium,Africa,Finance,Audit Logs,ISO 27001
+Data Leakage,High,Africa,Government,None,ISO 27001
+Regulatory Non-Compliance,High,Europe,Healthcare,None,GDPR
+Data Leakage,Medium,Asia,Government,None,ISO 27001
+Data Breach,Medium,Asia,Government,Encryption,None
+Data Breach,Low,South America,Finance,None,None
+Data Leakage,Medium,Africa,Healthcare,None,GDPR
+Unauthorized Access,Medium,North America,Finance,Audit Logs,HIPAA
+Unauthorized Access,Medium,Africa,Retail,None,HIPAA
+Data Breach,Medium,Africa,Finance,Encryption,ISO 27001
+Data Breach,Medium,South America,Finance,Encryption,ISO 27001
+Unauthorized Access,Low,North America,Finance,Audit Logs,ISO 27001
+Unauthorized Access,Medium,South America,Healthcare,None,HIPAA
+Data Leakage,Medium,North America,Finance,None,CCPA
+Data Leakage,Medium,Europe,Healthcare,Encryption,None
+Unauthorized Access,Low,North America,Technology,None,CCPA
+Data Leakage,High,South America,Retail,None,CCPA
+Data Leakage,Medium,Africa,Healthcare,None,HIPAA
+Regulatory Non-Compliance,Medium,North America,Technology,Access Controls,CCPA
+Data Leakage,High,North America,Healthcare,Audit Logs,GDPR
+Data Breach,Medium,Asia,Healthcare,Access Controls,ISO 27001
+Data Leakage,Low,Africa,Retail,Audit Logs,GDPR
+Data Leakage,Medium,Europe,Government,Encryption,None
+Unauthorized Access,Medium,South America,Government,None,ISO 27001
+Data Breach,High,Europe,Healthcare,Audit Logs,CCPA
+Data Leakage,Medium,Africa,Finance,Access Controls,None
+Data Leakage,Low,North America,Technology,None,ISO 27001
+Regulatory Non-Compliance,Medium,North America,Finance,Encryption,CCPA
+Data Leakage,Medium,Africa,Finance,Audit Logs,GDPR
+Data Leakage,Medium,North America,Healthcare,Audit Logs,ISO 27001
+Regulatory Non-Compliance,Medium,North America,Healthcare,Audit Logs,CCPA
+Unauthorized Access,Medium,North America,Healthcare,None,GDPR
+Data Leakage,High,South America,Healthcare,Access Controls,None
+Regulatory Non-Compliance,Medium,South America,Government,Access Controls,None
+Data Breach,Medium,Asia,Healthcare,Audit Logs,None
+Unauthorized Access,Low,Europe,Government,Encryption,None
+Data Breach,Low,Africa,Government,Encryption,HIPAA
+Data Breach,Medium,Africa,Healthcare,Access Controls,ISO 27001
+Regulatory Non-Compliance,Low,Africa,Retail,Encryption,ISO 27001
+Data Leakage,Low,Asia,Technology,Access Controls,HIPAA
+Regulatory Non-Compliance,Medium,South America,Finance,Audit Logs,CCPA
+Regulatory Non-Compliance,Low,Asia,Government,Access Controls,CCPA
+Regulatory Non-Compliance,High,Africa,Technology,Access Controls,None
+Regulatory Non-Compliance,Low,Europe,Retail,Audit Logs,GDPR
+Unauthorized Access,Medium,North America,Finance,Encryption,CCPA
+Data Leakage,Medium,South America,Finance,Access Controls,GDPR
+Data Breach,High,South America,Government,Access Controls,ISO 27001
+Data Breach,Low,Asia,Healthcare,Audit Logs,GDPR
+Data Leakage,Medium,South America,Retail,Encryption,ISO 27001
+Data Breach,High,Africa,Government,Access Controls,HIPAA
+Data Leakage,High,Africa,Retail,Audit Logs,HIPAA
+Data Breach,High,Asia,Healthcare,Access Controls,None
+Regulatory Non-Compliance,Medium,Africa,Healthcare,None,CCPA
+Data Breach,Low,Europe,Government,Audit Logs,None
+Data Leakage,Medium,Asia,Healthcare,Encryption,ISO 27001
+Data Leakage,High,Europe,Technology,Encryption,None
+Data Leakage,Medium,North America,Finance,Encryption,GDPR
+Data Leakage,Medium,Europe,Government,Encryption,ISO 27001
+Data Leakage,Medium,North America,Retail,Access Controls,HIPAA
+Unauthorized Access,High,North America,Technology,Access Controls,CCPA
+Unauthorized Access,Low,Europe,Government,Encryption,ISO 27001
+Data Breach,Medium,Asia,Healthcare,Encryption,ISO 27001
+Data Leakage,Medium,Africa,Healthcare,Encryption,GDPR
+Data Breach,Medium,Africa,Healthcare,Access Controls,CCPA
+Data Leakage,Medium,North America,Healthcare,Encryption,HIPAA
+Data Leakage,Low,North America,Retail,Encryption,ISO 27001
+Unauthorized Access,Medium,Asia,Technology,None,ISO 27001
+Unauthorized Access,Medium,South America,Finance,None,GDPR
+Regulatory Non-Compliance,Medium,Europe,Retail,Encryption,None
+Unauthorized Access,Low,North America,Retail,Audit Logs,HIPAA
+Regulatory Non-Compliance,Medium,Africa,Finance,Encryption,CCPA
+Regulatory Non-Compliance,Medium,Asia,Finance,None,ISO 27001
+Regulatory Non-Compliance,Low,Europe,Healthcare,Audit Logs,ISO 27001
+Regulatory Non-Compliance,Medium,Asia,Retail,Audit Logs,HIPAA
+Regulatory Non-Compliance,Low,Europe,Government,Encryption,None
+Data Breach,Low,Europe,Finance,None,ISO 27001
+Unauthorized Access,High,North America,Finance,None,HIPAA
+Regulatory Non-Compliance,Medium,Asia,Technology,Audit Logs,GDPR
+Data Leakage,High,Asia,Government,Encryption,None
+Unauthorized Access,Medium,Africa,Government,Access Controls,CCPA
+Unauthorized Access,Medium,Africa,Finance,Access Controls,ISO 27001
+Regulatory Non-Compliance,High,North America,Healthcare,None,HIPAA
+Data Breach,Medium,North America,Technology,Access Controls,GDPR
+Regulatory Non-Compliance,Medium,South America,Government,None,CCPA
+Data Breach,Medium,Africa,Finance,None,HIPAA
+Data Leakage,Medium,Europe,Government,None,HIPAA
+Unauthorized Access,High,Asia,Technology,Access Controls,CCPA
+Data Leakage,High,North America,Technology,None,GDPR
+Data Breach,High,Asia,Retail,Audit Logs,GDPR
+Data Breach,Low,Asia,Finance,Encryption,None
+Data Leakage,High,South America,Technology,Encryption,ISO 27001
+Data Breach,High,Africa,Retail,None,CCPA
+Data Leakage,Low,North America,Retail,Encryption,CCPA
+Unauthorized Access,Low,Asia,Government,Access Controls,CCPA
+Data Leakage,High,North America,Government,Access Controls,GDPR
+Unauthorized Access,Medium,Europe,Retail,Encryption,ISO 27001
+Data Leakage,High,South America,Government,Access Controls,None
+Data Breach,Low,Europe,Technology,Encryption,HIPAA
+Data Leakage,High,North America,Healthcare,Encryption,HIPAA
+Data Breach,Medium,North America,Technology,Encryption,CCPA
+Data Leakage,Low,Africa,Retail,None,ISO 27001
+Data Leakage,Low,Asia,Retail,Encryption,GDPR
+Regulatory Non-Compliance,High,Asia,Technology,None,ISO 27001
+Data Breach,Medium,Europe,Government,Encryption,ISO 27001
+Regulatory Non-Compliance,Medium,South America,Government,Encryption,GDPR
+Data Breach,Medium,Asia,Retail,Encryption,CCPA
+Regulatory Non-Compliance,High,Africa,Finance,Access Controls,ISO 27001
+Unauthorized Access,Medium,Europe,Government,None,HIPAA
+Data Leakage,High,Europe,Technology,None,GDPR
+Data Breach,Medium,Africa,Government,Encryption,None
+Data Breach,Medium,South America,Technology,Encryption,CCPA
+Data Leakage,Medium,Africa,Retail,Access Controls,GDPR
+Data Breach,Medium,South America,Government,Access Controls,None
+Data Breach,High,Africa,Technology,Access Controls,None
+Regulatory Non-Compliance,Medium,Africa,Retail,None,ISO 27001
+Data Breach,Medium,North America,Finance,None,ISO 27001
+Unauthorized Access,High,Europe,Technology,None,ISO 27001
+Unauthorized Access,Medium,Africa,Finance,Encryption,GDPR
+Data Leakage,Medium,Africa,Finance,None,GDPR
+Data Breach,High,Asia,Healthcare,Audit Logs,CCPA
+Data Leakage,Medium,Europe,Government,Audit Logs,ISO 27001

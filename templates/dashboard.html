@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Dashboard — NexusSec</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        function checkStatus() {
+            fetch('/api/status')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.status !== 'running') {
+                        location.reload();
+                    } else {
+                        setTimeout(checkStatus, 2000);
+                    }
+                });
+        }
+    </script>
+</head>
+<body class="dashboard-body" {% if loading %} onload="checkStatus()" {% endif %}>
+
+    <div class="grid-overlay"></div>
+
+    {% include 'partials/sidebar.html' %}
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        {% if loading %}
+        <div class="loader-screen">
+            <div class="loader-orb">
+                <div class="orb-ring r1"></div>
+                <div class="orb-ring r2"></div>
+                <div class="orb-ring r3"></div>
+                <svg width="32" height="32" viewBox="0 0 28 28" fill="none" class="orb-icon">
+                    <path d="M14 2L26 8V20L14 26L2 20V8L14 2Z" stroke="#00e5ff" stroke-width="1.5" fill="none"/>
+                    <circle cx="14" cy="14" r="4" fill="#00e5ff" opacity="0.8"/>
+                </svg>
+            </div>
+            <h2 class="loader-title">Analyzing Multi-Cloud IAM Environments</h2>
+            <p class="loader-sub">Collecting logs · Verifying SHA-256 hashes · Running ML anomaly detection · Calculating risk scores</p>
+            <div class="loader-steps">
+                <div class="step-item active" id="step1">
+                    <div class="step-dot"></div><span>Ingesting CloudTrail / Azure AD / GCP logs</span>
+                </div>
+                <div class="step-item" id="step2">
+                    <div class="step-dot"></div><span>Validating SHA-256 evidence integrity</span>
+                </div>
+                <div class="step-item" id="step3">
+                    <div class="step-dot"></div><span>Running Isolation Forest anomaly detection</span>
+                </div>
+                <div class="step-item" id="step4">
+                    <div class="step-dot"></div><span>Mapping to MITRE ATT&CK framework</span>
+                </div>
+                <div class="step-item" id="step5">
+                    <div class="step-dot"></div><span>Generating IAM relationship graph</span>
+                </div>
+            </div>
+        </div>
+
+        {% else %}
+        {% if data and data.report %}
+
+        <!-- TOPBAR -->
+        <div class="dash-topbar">
+            <div>
+                <div class="page-eyebrow">FORENSICS DASHBOARD</div>
+                <h1 class="page-title">Risk Intelligence Report</h1>
+            </div>
+            <div class="risk-badge-wrap">
+                <div class="risk-badge {{ data.report.risk_assessment.risk_level|lower }}">
+                    <div class="risk-label">RISK LEVEL</div>
+                    <div class="risk-level-text">{{ data.report.risk_assessment.risk_level }}</div>
+                    <div class="risk-score">Score: <strong>{{ data.report.risk_assessment.numeric_score }}</strong></div>
+                </div>
+
+                <button id="download-report-json" type="button" class="btn-download">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    Download Report JSON
+                </button>
+                <a href="/download_report" class="btn-download">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    Download Forensic Report
+                </a>
+            </div>
+        </div>
+        <script id="report-json-data" type="application/json">{{ data.report | tojson }}</script>
+
+        <!-- STATS ROW -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <div class="stat-icon teal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.integrity.details|length }}</div>
+                    <div class="stat-label">Evidence Files</div>
+                </div>
+                <div class="stat-tag status-{{ data.integrity.status }}">{{ data.integrity.status|upper }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon red">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.report.threats_mitre|length }}</div>
+                    <div class="stat-label">MITRE Threats</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.report.policy_violations|length }}</div>
+                    <div class="stat-label">Policy Violations</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.report.anomalies|length }}</div>
+                    <div class="stat-label">ML Anomalies</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon red">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.report.suspicious_logins|length }}</div>
+                    <div class="stat-label">Suspicious Logins</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon teal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22"/><path d="M17 5H9.5a2.5 2.5 0 0 0 0 5H14a2.5 2.5 0 0 1 0 5H6"/></svg>
+                </div>
+                <div>
+                    <div class="stat-value">{{ data.report.permission_changes|length }}</div>
+                    <div class="stat-label">Permission Changes</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARDS GRID -->
+        <div class="cards-grid">
+
+            <div class="card" style="--card-delay: 0s">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <div class="card-icon teal">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Evidence Integrity</h3>
+                    </div>
+                    <span class="card-badge sha">SHA-256</span>
+                </div>
+                <p class="card-status status-{{ data.integrity.status }}">● {{ data.integrity.status | upper }}</p>
+                <ul class="item-list">
+                {% for item in data.integrity.details[:5] %}
+                    <li class="item-row">
+                        <div class="item-left-col">
+                            <span class="item-name">{{ item.file }}</span>
+                            <span class="item-meta mono-text">
+                                SHA-256: {% if item.hash %}{{ item.hash[:12] }}...{% else %}—{% endif %}
+                            </span>
+                            {% if item.timestamp_hashed %}
+                                <span class="item-meta mono-text">Hashed: {{ item.timestamp_hashed }}</span>
+                            {% endif %}
+                        </div>
+                        <span class="integrity-tag {{ item.status }}">{{ item.status }}</span>
+                    </li>
+                {% endfor %}
+                </ul>
+            </div>
+
+            <div class="card" style="--card-delay: 0.1s">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <div class="card-icon red">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+                        </div>
+                        <h3>MITRE ATT&CK Map</h3>
+                    </div>
+                    <span class="card-badge mitre">ATT&CK</span>
+                </div>
+                <ul class="item-list">
+                {% for t in data.report.threats_mitre[:5] %}
+                    <li class="item-row threat-row">
+                        <div>
+                            <div class="threat-technique">{{ t.technique }}</div>
+                            <div class="threat-desc">{{ t.description }}</div>
+                            <div class="threat-user">↳ {{ t.user }}</div>
+                        </div>
+                    </li>
+                {% else %}
+                    <li class="item-row empty-row">No threats mapped.</li>
+                {% endfor %}
+                </ul>
+            </div>
+
+            <div class="card" style="--card-delay: 0.2s">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <div class="card-icon orange">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                        </div>
+                        <h3>Policy Violations</h3>
+                    </div>
+                </div>
+                <ul class="item-list">
+                {% for v in data.report.policy_violations[:5] %}
+                    <li class="item-row violation-row">
+                        <div class="violation-sev sev-{{ v.severity|lower }}">{{ v.severity }}</div>
+                        <div>
+                            <div class="violation-issue">{{ v.issue }}</div>
+                            <div class="violation-user">↳ {{ v.user }}</div>
+                        </div>
+                    </li>
+                {% else %}
+                    <li class="item-row empty-row">No violations found.</li>
+                {% endfor %}
+                </ul>
+            </div>
+
+            <div class="card" id="ml-anomaly-detection" style="--card-delay: 0.3s">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <div class="card-icon blue">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <h3>ML Anomaly Detection</h3>
+                    </div>
+                    <span class="card-badge ml">Isolation Forest</span>
+                </div>
+                <ul class="item-list">
+                {% for a in data.report.anomalies[:5] %}
+                    <li class="item-row anomaly-row">
+                        <div>
+                            <div class="anomaly-user">{{ a.user }}</div>
+                            <div class="anomaly-action">Action: <em>{{ a.action }}</em></div>
+                            <div class="anomaly-reason">{{ a.reason }}</div>
+                        </div>
+                    </li>
+                {% else %}
+                    <li class="item-row empty-row">No anomalies detected.</li>
+                {% endfor %}
+                </ul>
+            </div>
+
+        </div>
+
+        {% include 'partials/log_upload_panel.html' %}
+
+        <!-- NEW: SUSPICIOUS LOGIN ALERTS -->
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">AUTHENTICATION TRIAGE</div>
+                    <h2 class="section-title">Suspicious Login Alerts</h2>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>User</th>
+                            <th>Source IP</th>
+                            <th>Suspicion</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for ev in data.report.suspicious_logins[:30] %}
+                        <tr class="table-row">
+                            <td class="mono-text td-time">{{ ev.timestamp }}</td>
+                            <td class="td-user">{{ ev.user }}</td>
+                            <td class="mono-text">{{ ev.source_ip }}</td>
+                            <td><span class="status-badge failed">{{ ev.suspicion_type }}</span></td>
+                            <td>{{ ev.details }}</td>
+                        </tr>
+                    {% else %}
+                        <tr class="table-row"><td colspan="5" class="mono-text table-empty-text">No suspicious login alerts found.</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- NEW: PERMISSION CHANGE TIMELINE -->
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">IAM CHANGE CONTROL</div>
+                    <h2 class="section-title">Permission Change Timeline</h2>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>User</th>
+                            <th>Action</th>
+                            <th>Policy</th>
+                            <th>Flag</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for ev in data.report.permission_changes[-30:] %}
+                        <tr class="table-row">
+                            <td class="mono-text td-time">{{ ev.timestamp }}</td>
+                            <td class="td-user">{{ ev.user }}</td>
+                            <td class="td-action mono-text">{{ ev.action }}</td>
+                            <td class="mono-text">{{ ev.policy_name or '—' }}</td>
+                            <td>
+                                {% if ev.flag %}
+                                    <span class="status-badge failed">{{ ev.flag }}</span>
+                                {% else %}
+                                    <span class="status-badge success">OK</span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                    {% else %}
+                        <tr class="table-row"><td colspan="5" class="mono-text table-empty-text">No permission changes detected.</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- NEW: USER RISK TABLE -->
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">IDENTITY RISK</div>
+                    <h2 class="section-title">User Risk Scores</h2>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Score</th>
+                            <th>Level</th>
+                            <th>Failed Logins</th>
+                            <th>Suspicious Logins</th>
+                            <th>Privilege Changes</th>
+                            <th>ML Anomalies</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for user, info in data.report.user_risk.items() %}
+                        <tr class="table-row">
+                            <td class="td-user">{{ user }}</td>
+                            <td class="mono-text">{{ info.score }}</td>
+                            <td>
+                                <span class="status-badge {{ 'failed' if info.level == 'HIGH' else ('warning' if info.level == 'MEDIUM' else 'success') }}">{{ info.level }}</span>
+                            </td>
+                            <td class="mono-text">{{ info.factors.failed_logins }}</td>
+                            <td class="mono-text">{{ info.factors.suspicious_logins }}</td>
+                            <td class="mono-text">{{ info.factors.privilege_changes }}</td>
+                            <td class="mono-text">{{ info.factors.ml_anomalies }}</td>
+                        </tr>
+                    {% else %}
+                        <tr class="table-row"><td colspan="7" class="mono-text table-empty-text">No user risk data available.</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- IAM GRAPH -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">VISUALIZATION</div>
+                    <h2 class="section-title">IAM Relationship Graph</h2>
+                </div>
+                <div class="graph-legend">
+                    <span class="legend-dot legend-user"></span><span>Users</span>
+                    <span class="legend-dot legend-role"></span><span>Roles</span>
+                    <span class="legend-dot legend-resource"></span><span>Resources</span>
+                </div>
+            </div>
+
+            {% if data.report.graph_insights.escalation_paths %}
+            <div class="alert-danger">
+                <div class="alert-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div>
+                    <strong>Critical Escalation Paths Detected</strong>
+                    <ul class="escalation-list">
+                    {% for path in data.report.graph_insights.escalation_paths %}
+                        <li>{{ path }}</li>
+                    {% endfor %}
+                    </ul>
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="graph-img-wrap viz-panel">
+                {{ data.iam_graph_html | safe }}
+            </div>
+        </section>
+
+        <!-- ATTACK TIMELINE (PLOTLY) -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">TEMPORAL ANALYSIS</div>
+                    <h2 class="section-title">Attack Timeline</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.timeline_html | safe }}
+            </div>
+        </section>
+
+        <!-- RISK DASHBOARD (PLOTLY) -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">IDENTITY RISK</div>
+                    <h2 class="section-title">Risk Dashboard</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.risk_dash_html | safe }}
+            </div>
+        </section>
+
+        <!-- GEO MAP (PLOTLY) -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">GEOLOCATION</div>
+                    <h2 class="section-title">Login Geo Map</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.geo_map_html | safe }}
+            </div>
+        </section>
+
+        <!-- HEATMAP (PLOTLY) -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">ACTIVITY FREQUENCY</div>
+                    <h2 class="section-title">Alert Heatmap</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.heatmap_html | safe }}
+            </div>
+        </section>
+
+        <!-- PERMISSION GRAPH (PLOTLY) -->
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">API METRICS</div>
+                    <h2 class="section-title">Permission Action Frequency</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.permission_html | safe }}
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">CHRONOLOGICAL EVENTS</div>
+                    <h2 class="section-title">Log Event Timeline</h2>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Provider</th>
+                            <th>Identity</th>
+                            <th>Action</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for ev in data.report.timeline %}
+                        <tr class="table-row">
+                            <td class="mono-text td-time">{{ ev.timestamp }}</td>
+                            <td><span class="provider-badge prov-{{ ev.provider|lower|replace(' ','') }}">{{ ev.provider }}</span></td>
+                            <td class="td-user">{{ ev.user_identity }}</td>
+                            <td class="td-action mono-text">{{ ev.action }}</td>
+                            <td><span class="status-badge {{ ev.status|lower }}">{{ ev.status }}</span></td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        {% elif data and data.status == 'failed' %}
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">ANALYSIS STATUS</div>
+                    <h2 class="section-title">Analysis Failed</h2>
+                </div>
+            </div>
+            <div class="alert-danger">
+                <div class="alert-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div>
+                    <strong>Could not complete analysis.</strong>
+                    <div class="mono-text failed-error-text">Error: {{ data.error or 'Unknown error' }}</div>
+                </div>
+            </div>
+            {% include 'partials/log_upload_panel.html' %}
+        </section>
+        {% else %}
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">ANALYSIS STATUS</div>
+                    <h2 class="section-title">No Analysis Results Yet</h2>
+                </div>
+            </div>
+            <p class="mono-text no-results-text">Start a forensic run to generate the full report output.</p>
+            {% include 'partials/log_upload_panel.html' %}
+        </section>
+        {% endif %}
+        {% endif %}
+
+    </main>
+
+    <script>
+    // Loader step animation
+    if (document.querySelector('.loader-screen')) {
+        const steps = ['step1','step2','step3','step4','step5'];
+        let current = 0;
+        function nextStep() {
+            if (current < steps.length) {
+                const el = document.getElementById(steps[current]);
+                if (el) el.classList.add('active');
+                current++;
+                setTimeout(nextStep, 1400);
+            }
+        }
+        setTimeout(nextStep, 800);
+    }
+
+    // Card entrance animations
+    document.querySelectorAll('.card, .stat-card, .section-panel').forEach((el, i) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = `opacity 0.5s ease ${el.style.getPropertyValue('--card-delay') || i * 0.08 + 's'}, transform 0.5s ease ${el.style.getPropertyValue('--card-delay') || i * 0.08 + 's'}`;
+        setTimeout(() => {
+            el.style.opacity = '1';
+            el.style.transform = 'translateY(0)';
+        }, 100 + i * 80);
+    });
+
+    // Table row hover highlights
+    document.querySelectorAll('.table-row').forEach(row => {
+        row.addEventListener('mouseenter', () => {
+            row.style.background = 'rgba(0,229,255,0.04)';
+        });
+        row.addEventListener('mouseleave', () => {
+            row.style.background = '';
+        });
+    });
+
+    // Download the current report as JSON (frontend-only).
+    const reportDataNode = document.getElementById('report-json-data');
+    const reportData = reportDataNode ? JSON.parse(reportDataNode.textContent) : null;
+    const dlBtn = document.getElementById('download-report-json');
+    if (dlBtn && reportData) {
+        dlBtn.addEventListener('click', () => {
+            const blob = new Blob([JSON.stringify(reportData, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${reportData.report_id || 'iam_report'}.json`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+        });
+    }
+
+    // Collapsible sidebar
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    if (sidebarToggle) {
+        sidebarToggle.addEventListener('click', () => {
+            document.body.classList.toggle('sidebar-collapsed');
+        });
+    }
+    </script>
+</body>
+</html>

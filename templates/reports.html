@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports — NexusSec</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-body">
+    <div class="grid-overlay"></div>
+    {% include 'partials/sidebar.html' %}
+
+    <main class="main-content">
+        <section class="section-panel">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">REPORTS</div>
+                    <h2 class="section-title">Report Center</h2>
+                </div>
+            </div>
+
+            <div class="report-actions">
+                <a href="/download_report" class="btn-download">
+                    <i class="fa-solid fa-file-pdf"></i> Download Forensic PDF
+                </a>
+                <a href="/dashboard" class="btn-download">
+                    <i class="fa-solid fa-file-code"></i> Download JSON (Dashboard)
+                </a>
+            </div>
+        </section>
+
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">ARCHIVE</div>
+                    <h2 class="section-title">Generated Reports</h2>
+                </div>
+            </div>
+            <div class="table-wrap">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>Filename</th>
+                            <th>Type</th>
+                            <th>Download</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    {% for file in report_files %}
+                        <tr class="table-row">
+                            <td class="mono-text">{{ file }}</td>
+                            <td>
+                                <span class="status-badge {{ 'failed' if file.lower().endswith('.pdf') else 'success' }}">
+                                    {{ 'PDF' if file.lower().endswith('.pdf') else 'JSON' }}
+                                </span>
+                            </td>
+                            <td><a class="nav-link reports-link" href="/reports/file/{{ file }}"><i class="fa-solid fa-download"></i> Download</a></td>
+                        </tr>
+                    {% else %}
+                        <tr class="table-row">
+                            <td colspan="3" class="mono-text table-empty-text">No reports found in outputs/reports yet.</td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    if (sidebarToggle) {
+        sidebarToggle.addEventListener('click', () => {
+            document.body.classList.toggle('sidebar-collapsed');
+        });
+    }
+    </script>
+</body>
+</html>
