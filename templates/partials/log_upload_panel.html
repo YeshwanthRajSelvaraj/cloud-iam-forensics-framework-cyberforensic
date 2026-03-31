@@ -1,0 +1,40 @@
+<!-- LOG UPLOAD -->
+<section class="section-panel timeline-section">
+    <div class="section-header">
+        <div>
+            <div class="section-eyebrow">EVIDENCE INGEST</div>
+            <h2 class="section-title">Upload Log Files</h2>
+        </div>
+    </div>
+
+    <div class="upload-panel">
+        <form action="/upload_logs" method="POST" enctype="multipart/form-data" class="upload-form">
+            <div class="upload-row">
+                <label class="upload-label" for="log_files">
+                    <i class="fa-solid fa-upload"></i> Select JSON/CSV logs
+                </label>
+                <input
+                    id="log_files"
+                    name="log_files"
+                    type="file"
+                    multiple
+                    accept=".json,.jsonl,.csv"
+                    class="file-input"
+                />
+            </div>
+
+            <div class="upload-hint">
+                Files will be stored in the project <b>logs/</b> folder, then the analysis pipeline will re-run automatically.
+            </div>
+
+            <div class="upload-hint" style="margin-top:-0.15rem; color: var(--text-dim);">
+                Supported formats: <b>.json</b> (CloudWatch Logs export), <b>.jsonl</b> (one JSON object per line), and <b>.csv</b>.
+            </div>
+
+            <button type="submit" class="btn-rerun">
+                <i class="fa-solid fa-sparkles"></i> Upload & Re-Analyze
+            </button>
+        </form>
+    </div>
+</section>
+

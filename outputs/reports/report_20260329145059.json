@@ -1,0 +1,255 @@
+{
+    "report_id": "report_20260329145059",
+    "generated_at": "2026-03-29T14:50:59.725983Z",
+    "evidence_integrity": {
+        "status": "secure",
+        "details": [
+            {
+                "file": "aws_cloudtrail.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "azure_activity.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "gcp_audit.json",
+                "status": "INTACT"
+            },
+            {
+                "file": "ingested_logs.csv",
+                "status": "INTACT"
+            }
+        ]
+    },
+    "risk_assessment": {
+        "numeric_score": 28,
+        "risk_level": "HIGH",
+        "contributing_factors": {
+            "anomaly_count": 4,
+            "violation_count": 4,
+            "threat_count": 0
+        }
+    },
+    "policy_violations": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        }
+    ],
+    "anomalies": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "action": "POST",
+            "time": "2015-01-13 07:59:03.214000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "action": "GET",
+            "time": "2015-01-13 07:58:53.213000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "action": "DescribeTrails",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        }
+    ],
+    "threats_mitre": [],
+    "graph_insights": {
+        "escalation_paths": [
+            "Escalation path found: system can access '*'",
+            "Escalation path found: alice can access '*'",
+            "Escalation path found: frank can access '*'",
+            "Escalation path found: 123456789012 can access '*'"
+        ],
+        "central_nodes": [
+            [
+                "None",
+                10
+            ],
+            [
+                "system",
+                1
+            ],
+            [
+                "Government",
+                1
+            ]
+        ]
+    },
+    "timeline": [
+        {
+            "event_id": "fc5a2405-6f6d-4cde-b5d3-bcf867184eff",
+            "timestamp": "2026-03-29T14:50:58.507195+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Leakage",
+            "status": "SUCCESS",
+            "resource": "Government",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "fec500bf-9ddb-4343-9ea3-6ce1948b00f7",
+            "timestamp": "2026-03-29T14:50:58.506922+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Healthcare",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "1d4d5d75-bc0b-4e32-89fa-7ad68a433d19",
+            "timestamp": "2026-03-29T14:50:58.506646+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Leakage",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "e5501cc3-7026-479c-838c-ffbfbcc88028",
+            "timestamp": "2026-03-29T14:50:58.506348+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Unauthorized Access",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "bd91a1f6-e208-4427-ae20-a9c99fd33913",
+            "timestamp": "2026-03-29T14:50:58.505909+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Unauthorized Access",
+            "status": "SUCCESS",
+            "resource": "Technology",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "dc3a981d-386f-4828-9fd4-3bd8686584ee",
+            "timestamp": "2026-03-29T14:50:58.504959+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "ccf4a9ac-4a48-4277-8033-6187848224e8",
+            "timestamp": "2026-03-29T14:50:58.504671+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Regulatory Non-Compliance",
+            "status": "SUCCESS",
+            "resource": "Retail",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "35c825f7-bc3c-4e14-9eea-57dad87490ec",
+            "timestamp": "2026-03-29T14:50:58.504415+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Technology",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "7683d0ca-cfa3-4f82-84cf-873c7b3a82a0",
+            "timestamp": "2026-03-29T14:50:58.504176+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Government",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        },
+        {
+            "event_id": "d250bfe5-8c6e-4740-89c2-9f1a558f2df4",
+            "timestamp": "2026-03-29T14:50:58.503929+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Leakage",
+            "status": "SUCCESS",
+            "resource": "Retail",
+            "role_assumed": "None",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 14.0,
+            "day_of_week": 6.0
+        }
+    ]
+}

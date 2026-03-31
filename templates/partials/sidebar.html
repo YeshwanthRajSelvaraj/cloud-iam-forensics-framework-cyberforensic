@@ -1,0 +1,81 @@
+<aside class="sidebar" id="soc-sidebar">
+    <button class="sidebar-toggle" id="sidebar-toggle" type="button" title="Toggle sidebar">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="sidebar-logo">
+        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L26 8V20L14 26L2 20V8L14 2Z" stroke="#00e5ff" stroke-width="1.5" fill="none"/>
+            <path d="M14 7L21 11V17L14 21L7 17V11L14 7Z" fill="#00e5ff" opacity="0.15" stroke="#00e5ff" stroke-width="1"/>
+            <circle cx="14" cy="14" r="3" fill="#00e5ff"/>
+        </svg>
+        <span class="logo-text">NEXUS<span class="logo-accent">SEC</span></span>
+    </div>
+
+    <div class="sidebar-divider"></div>
+
+    <nav class="sidebar-nav">
+        <span class="nav-label">NAVIGATION</span>
+        <a href="/" class="nav-link {% if active_page == 'home' %}active{% endif %}" title="Home">
+            <i class="fa-solid fa-house"></i><span class="nav-text">Home</span>
+        </a>
+        <a href="/dashboard" class="nav-link {% if active_page == 'dashboard' %}active{% endif %}" title="Dashboard">
+            <i class="fa-solid fa-chart-line"></i><span class="nav-text">Dashboard</span>
+            {% if high_risk %}<span class="nav-badge danger">HIGH</span>{% endif %}
+        </a>
+
+        <span class="nav-label nav-group-gap">VISUAL ANALYTICS</span>
+        <a href="/iam-graph" class="nav-link {% if active_page == 'iam_graph' %}active{% endif %}" title="IAM Graph">
+            <i class="fa-solid fa-diagram-project"></i><span class="nav-text">IAM Graph</span>
+        </a>
+        <a href="/timeline" class="nav-link {% if active_page == 'timeline' %}active{% endif %}" title="Attack Timeline">
+            <i class="fa-solid fa-chart-column"></i><span class="nav-text">Timeline</span>
+        </a>
+        <a href="/risk" class="nav-link {% if active_page == 'risk' %}active{% endif %}" title="Risk Dashboard">
+            <i class="fa-solid fa-shield-halved"></i><span class="nav-text">Risk Charts</span>
+        </a>
+        <a href="/geo-map" class="nav-link {% if active_page == 'geo_map' %}active{% endif %}" title="Geo Map">
+            <i class="fa-solid fa-earth-americas"></i><span class="nav-text">Geo Map</span>
+        </a>
+        <a href="/heatmap" class="nav-link {% if active_page == 'heatmap' %}active{% endif %}" title="Heatmap">
+            <i class="fa-solid fa-fire"></i><span class="nav-text">Heatmap</span>
+            {% if alerts_count and alerts_count > 0 %}<span class="nav-badge warn">{{ alerts_count }}</span>{% endif %}
+        </a>
+
+        <span class="nav-label nav-group-gap">ANALYSIS</span>
+        <a href="/permissions" class="nav-link {% if active_page == 'permissions' %}active{% endif %}" title="Permission Analysis">
+            <i class="fa-solid fa-key"></i><span class="nav-text">Permission Analysis</span>
+        </a>
+        <a href="/dashboard#ml-anomaly-detection" class="nav-link" title="Anomaly Detection">
+            <i class="fa-solid fa-triangle-exclamation"></i><span class="nav-text">Anomaly Detection</span>
+        </a>
+
+        <span class="nav-label nav-group-gap">REPORTS</span>
+        <a href="/download_report" class="nav-link" title="Download Report">
+            <i class="fa-solid fa-file-pdf"></i><span class="nav-text">Download Report</span>
+        </a>
+        <a href="/reports" class="nav-link {% if active_page == 'reports' %}active{% endif %}" title="View Reports">
+            <i class="fa-solid fa-folder-open"></i><span class="nav-text">View Reports</span>
+        </a>
+    </nav>
+
+    <div class="sidebar-divider"></div>
+
+    <div class="sidebar-action">
+        <span class="nav-label">ACTIONS</span>
+        <form action="/run_analysis" method="POST">
+            <button type="submit" class="btn-rerun">
+                <i class="fa-solid fa-rotate-right"></i>
+                <span class="nav-text">Re-Run Analysis</span>
+            </button>
+        </form>
+    </div>
+
+    <div class="sidebar-footer">
+        <div class="sys-status">
+            <span class="pulse-dot"></span>
+            <span class="mono-text sys-active-text">SYSTEM ACTIVE</span>
+        </div>
+        <div class="mono-text sys-version-text">v4.2.1 — INTERNAL</div>
+    </div>
+</aside>

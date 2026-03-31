@@ -1,0 +1,1 @@
+{"logGroup": "CloudTrail", "logEvents": [{"id": "x1", "timestamp": "1421116143214", "message": "{\"eventTime\": \"2015-02-17T02:35:10Z\", \"eventName\": \"ConsoleLogin\", \"userIdentity\": {\"principalId\": \"testuser\"}, \"sourceIPAddress\": \"1.2.3.4\", \"errorCode\": \"FailedAuthentication\"}"}]}

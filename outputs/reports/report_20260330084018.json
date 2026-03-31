@@ -1,0 +1,795 @@
+{
+    "report_id": "report_20260330084018",
+    "generated_at": "2026-03-30T08:40:18.237829Z",
+    "evidence_integrity": {
+        "status": "secure",
+        "details": [
+            {
+                "file": "uploaded_test.jsonl",
+                "status": "INTACT",
+                "hash": "bd2c3bd5313b20f458c0699a8a735b421b0985747291fcefcda208fdb9357439",
+                "timestamp_hashed": "2026-03-30T08:39:17.934134Z"
+            },
+            {
+                "file": "uploaded_test.json",
+                "status": "INTACT",
+                "hash": "43a53746fd89e08407f2dd56e3e667c547c9e4582ff1a32e36a3a3ffe624495e",
+                "timestamp_hashed": "2026-03-30T08:39:17.933586Z"
+            },
+            {
+                "file": "uploaded_test.csv",
+                "status": "INTACT",
+                "hash": "563a83c13a420720aa04006a258d7e3aaddbbe16d2bd084b948356ec52178e35",
+                "timestamp_hashed": "2026-03-30T08:39:17.932823Z"
+            },
+            {
+                "file": "uploaded_raw_event_test.jsonl",
+                "status": "INTACT",
+                "hash": "c431d7842d3e439274f88c0e0e6f770f32df4b242cb19597653508ddae6ef898",
+                "timestamp_hashed": "2026-03-30T08:39:17.931960Z"
+            },
+            {
+                "file": "uploaded_raw_event_test.json",
+                "status": "INTACT",
+                "hash": "73dd7a0f61771f59931541b9bd2c147af87bb98584aba3b88af8019a466b8454",
+                "timestamp_hashed": "2026-03-30T08:39:17.930604Z"
+            },
+            {
+                "file": "uploaddash_event.json",
+                "status": "INTACT",
+                "hash": "869e309c4b27c6a1003d2e702117eb74923db26c8ab7a9005c892b11b8e39372",
+                "timestamp_hashed": "2026-03-30T08:39:17.929736Z"
+            },
+            {
+                "file": "sample_login_permission.json",
+                "status": "INTACT",
+                "hash": "fabcf3e2607d2967ac2800998678385f17afcfc0b7b852dd9cdbe090fb494d3e",
+                "timestamp_hashed": "2026-03-30T08:39:17.928883Z"
+            },
+            {
+                "file": "ingested_logs.csv",
+                "status": "INTACT",
+                "hash": "9b68ce2f0710746bf9d5d4364d4ca2d79cf596c5cfeb174baad28d38e77dded0",
+                "timestamp_hashed": "2026-03-30T08:39:17.927714Z"
+            },
+            {
+                "file": "event_history.json",
+                "status": "INTACT",
+                "hash": "26a792db36a3afba23b1dd277fcc9f15a7313c4a92e4e4cc0494846af345ecff",
+                "timestamp_hashed": "2026-03-30T08:39:17.926040Z"
+            },
+            {
+                "file": "converted-1774859650488.json",
+                "status": "INTACT",
+                "hash": "be82ff3caa610334a7d66ef469f8703b9fed6a64539b993cc1e07601b1f88492",
+                "timestamp_hashed": "2026-03-30T08:39:17.924854Z"
+            },
+            {
+                "file": "CLOUD_VULRABILITES_DATASET.jsonl",
+                "status": "INTACT",
+                "hash": "3909006a425d89138bfde063accc74f7d182bc14b97863a55ce8446e8ba59762",
+                "timestamp_hashed": "2026-03-30T08:39:17.921804Z"
+            },
+            {
+                "file": "cloud_security_dataset.csv",
+                "status": "INTACT",
+                "hash": "c65de865336c57d37c4982733b5e06d7d98d6e552ae4f38caa3fb1aac0db2347",
+                "timestamp_hashed": "2026-03-30T08:39:17.918146Z"
+            },
+            {
+                "file": "aws-cloudtrail-log-example.json",
+                "status": "INTACT",
+                "hash": "5057630731fa38968d06c244320c8dba3cbdefb1097e6d73cdfb983b7dcdeb8e",
+                "timestamp_hashed": "2026-03-30T08:39:17.914353Z"
+            },
+            {
+                "file": "access-log-example.json",
+                "status": "INTACT",
+                "hash": "0582e3b4162835ca792e86867525c39b714f7effbd1f8afb9f46040546416819",
+                "timestamp_hashed": "2026-03-30T08:39:17.913643Z"
+            },
+            {
+                "file": "20260330082609_CLOUD_VULRABILITES_DATASET.jsonl",
+                "status": "INTACT",
+                "hash": "3909006a425d89138bfde063accc74f7d182bc14b97863a55ce8446e8ba59762",
+                "timestamp_hashed": "2026-03-30T08:39:17.912465Z"
+            },
+            {
+                "file": "20260330081405_CLOUD_VULRABILITES_DATASET.jsonl",
+                "status": "INTACT",
+                "hash": "3909006a425d89138bfde063accc74f7d182bc14b97863a55ce8446e8ba59762",
+                "timestamp_hashed": "2026-03-30T08:39:17.909478Z"
+            },
+            {
+                "file": "20260330075742_CLOUD_VULRABILITES_DATASET.jsonl",
+                "status": "INTACT",
+                "hash": "3909006a425d89138bfde063accc74f7d182bc14b97863a55ce8446e8ba59762",
+                "timestamp_hashed": "2026-03-30T08:39:17.906799Z"
+            },
+            {
+                "file": "20260330074244_CLOUD_VULRABILITES_DATASET.jsonl",
+                "status": "INTACT",
+                "hash": "3909006a425d89138bfde063accc74f7d182bc14b97863a55ce8446e8ba59762",
+                "timestamp_hashed": "2026-03-30T08:39:17.903890Z"
+            },
+            {
+                "file": "gcp_audit.json",
+                "status": "INTACT",
+                "hash": "84c5c6bf6aa8972ae7766fe9b8e88c0ae8e63d71a8835450a7051c6601b1aa8f",
+                "timestamp_hashed": "2026-03-29T13:17:56.225292Z"
+            },
+            {
+                "file": "azure_activity.json",
+                "status": "INTACT",
+                "hash": "eb5ea25a27ae904ce71f3076b4c43584dbab95bfd0868bd458b5a32b7615a108",
+                "timestamp_hashed": "2026-03-29T13:17:56.224685Z"
+            },
+            {
+                "file": "aws_cloudtrail.json",
+                "status": "INTACT",
+                "hash": "cc2012efa4f3f589138401cca0cde072d702b29bd12f974af2af2cedf9db9cd5",
+                "timestamp_hashed": "2026-03-29T13:17:56.224235Z"
+            }
+        ]
+    },
+    "risk_assessment": {
+        "numeric_score": 127,
+        "risk_level": "HIGH",
+        "contributing_factors": {
+            "anomaly_count": 17,
+            "violation_count": 17,
+            "threat_count": 2
+        }
+    },
+    "policy_violations": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e1",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e2",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e3",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e4",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e5",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "e6",
+            "user": "alice",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "p1",
+            "user": "bob",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "p2",
+            "user": "bob",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "7fdb8d95-81f1-4ffa-809a-d86f4e970d0e",
+            "user": "uploaddashuser",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "497bdf30-b55a-44d2-a9ba-66af3ed324ae",
+            "user": "rawuser",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "x1",
+            "user": "testuser",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "1631be0c-f4ca-433d-b4c7-bb8927d5f50d",
+            "user": "rawjsonluser",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        },
+        {
+            "event_id": "j1",
+            "user": "jsonluser",
+            "issue": "Wildcard (*) permission usage detected.",
+            "severity": "HIGH"
+        }
+    ],
+    "anomalies": [
+        {
+            "event_id": "49545295115971876468408574808465530214343480843939348498",
+            "user": "alice",
+            "action": "POST",
+            "time": "2015-01-13 07:59:03.214000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "49545295115971876468408574808414755329919666212443258898",
+            "user": "frank",
+            "action": "GET",
+            "time": "2015-01-13 07:58:53.213000+00:00",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "11ffbf73-2e62-4a5b-b218-ae13573f0054",
+            "user": "123456789012",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "eb1b451e-e7c8-4dae-ab34-2baef9a8394e",
+            "user": "123456789012",
+            "action": "DescribeTrails",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e1",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e2",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e3",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e4",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e5",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "e6",
+            "user": "alice",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "p1",
+            "user": "bob",
+            "action": "AttachUserPolicy",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "p2",
+            "user": "bob",
+            "action": "CreateRole",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "7fdb8d95-81f1-4ffa-809a-d86f4e970d0e",
+            "user": "uploaddashuser",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "497bdf30-b55a-44d2-a9ba-66af3ed324ae",
+            "user": "rawuser",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "x1",
+            "user": "testuser",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "1631be0c-f4ca-433d-b4c7-bb8927d5f50d",
+            "user": "rawjsonluser",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        },
+        {
+            "event_id": "j1",
+            "user": "jsonluser",
+            "action": "ConsoleLogin",
+            "time": "NaT",
+            "reason": "Unusual access pattern detected based on time/action frequency."
+        }
+    ],
+    "threats_mitre": [
+        {
+            "event_id": "MULTIPLE_FAILED",
+            "user": "alice",
+            "technique": "T1110",
+            "description": "Brute Force Suspected"
+        },
+        {
+            "event_id": "p2",
+            "user": "bob",
+            "technique": "T1078",
+            "description": "Valid Accounts (Escalation)"
+        }
+    ],
+    "graph_insights": {
+        "escalation_paths": [
+            "Escalation path found: system can access '*'",
+            "Escalation path found: alice can access '*'",
+            "Escalation path found: frank can access '*'",
+            "Escalation path found: 123456789012 can access '*'",
+            "Escalation path found: bob can access '*'",
+            "Escalation path found: uploaddashuser can access '*'",
+            "Escalation path found: rawuser can access '*'",
+            "Escalation path found: testuser can access '*'",
+            "Escalation path found: rawjsonluser can access '*'",
+            "Escalation path found: jsonluser can access '*'"
+        ],
+        "central_nodes": [
+            [
+                "None",
+                16
+            ],
+            [
+                "*",
+                2
+            ],
+            [
+                "bob",
+                2
+            ]
+        ]
+    },
+    "suspicious_logins": [
+        {
+            "event_id": "e1",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.10",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e2",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.11",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e3",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.12",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e4",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.13",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e5",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.14",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e6",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.15",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "BRUTE_FORCE",
+            "details": "User has >5 failed login attempts (6 observed)."
+        },
+        {
+            "event_id": "e2",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.11",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "IP_ANOMALY",
+            "details": "Frequent IP changes detected (unique IPs: 6). Previous: 10.0.0.10, Current: 10.0.0.11."
+        },
+        {
+            "event_id": "e3",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.12",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "IP_ANOMALY",
+            "details": "Frequent IP changes detected (unique IPs: 6). Previous: 10.0.0.11, Current: 10.0.0.12."
+        },
+        {
+            "event_id": "e4",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.13",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "IP_ANOMALY",
+            "details": "Frequent IP changes detected (unique IPs: 6). Previous: 10.0.0.12, Current: 10.0.0.13."
+        },
+        {
+            "event_id": "e5",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.14",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "IP_ANOMALY",
+            "details": "Frequent IP changes detected (unique IPs: 6). Previous: 10.0.0.13, Current: 10.0.0.14."
+        },
+        {
+            "event_id": "e6",
+            "timestamp": null,
+            "user": "alice",
+            "source_ip": "10.0.0.15",
+            "action": "ConsoleLogin",
+            "status": "FAILED",
+            "suspicion_type": "IP_ANOMALY",
+            "details": "Frequent IP changes detected (unique IPs: 6). Previous: 10.0.0.14, Current: 10.0.0.15."
+        }
+    ],
+    "permission_changes": [
+        {
+            "timestamp": null,
+            "event_id": "p1",
+            "user": "bob",
+            "action": "AttachUserPolicy",
+            "status": "SUCCESS",
+            "role": "None",
+            "resource": "*",
+            "source_ip": "203.0.113.50",
+            "policy_name": "AdministratorAccess",
+            "flag": "PRIVILEGE_ESCALATION",
+            "details": "High-privilege policy assignment detected."
+        },
+        {
+            "timestamp": null,
+            "event_id": "p2",
+            "user": "bob",
+            "action": "CreateRole",
+            "status": "SUCCESS",
+            "role": "TempAdminRole",
+            "resource": "*",
+            "source_ip": "203.0.113.50",
+            "policy_name": null,
+            "flag": null,
+            "details": "IAM permission/role change detected."
+        }
+    ],
+    "user_risk": {
+        "123456789012": {
+            "score": 2,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 0,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 2
+            }
+        },
+        "alice": {
+            "score": 52,
+            "level": "HIGH",
+            "factors": {
+                "failed_logins": 6,
+                "suspicious_logins": 11,
+                "privilege_changes": 0,
+                "ml_anomalies": 7
+            }
+        },
+        "bob": {
+            "score": 12,
+            "level": "MEDIUM",
+            "factors": {
+                "failed_logins": 0,
+                "suspicious_logins": 0,
+                "privilege_changes": 2,
+                "ml_anomalies": 2
+            }
+        },
+        "frank": {
+            "score": 1,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 0,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        },
+        "jsonluser": {
+            "score": 3,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 1,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        },
+        "rawjsonluser": {
+            "score": 3,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 1,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        },
+        "rawuser": {
+            "score": 3,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 1,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        },
+        "testuser": {
+            "score": 3,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 1,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        },
+        "uploaddashuser": {
+            "score": 3,
+            "level": "LOW",
+            "factors": {
+                "failed_logins": 1,
+                "suspicious_logins": 0,
+                "privilege_changes": 0,
+                "ml_anomalies": 1
+            }
+        }
+    },
+    "timeline": [
+        {
+            "event_id": "dee19787-3d3f-43fc-bfad-aaa487079cf5",
+            "timestamp": "2026-03-30T08:39:17.593194+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Unauthorized Access",
+            "status": "SUCCESS",
+            "resource": "Retail",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "28cede79-037c-44fc-a709-f611849165ec",
+            "timestamp": "2026-03-30T08:39:17.587731+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Leakage",
+            "status": "SUCCESS",
+            "resource": "Government",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "d2838d1d-6490-4b86-87a6-1ace8c923bde",
+            "timestamp": "2026-03-30T08:39:17.587341+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Healthcare",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "24c374fe-a41c-43d6-924e-d4258e6e4caa",
+            "timestamp": "2026-03-30T08:39:17.586895+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Leakage",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "3c31e146-38e4-47fb-8cbc-4f5ff0c253ac",
+            "timestamp": "2026-03-30T08:39:17.586248+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Unauthorized Access",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "e0771abd-314b-487a-98c6-abcbdaa31355",
+            "timestamp": "2026-03-30T08:39:17.585825+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Unauthorized Access",
+            "status": "SUCCESS",
+            "resource": "Technology",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "f659ff9c-0c7e-4223-9b0d-00cb8b97e72f",
+            "timestamp": "2026-03-30T08:39:17.585373+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Finance",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "500b343b-3755-4a9c-9c2d-8c1453b56b74",
+            "timestamp": "2026-03-30T08:39:17.585220+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Regulatory Non-Compliance",
+            "status": "SUCCESS",
+            "resource": "Retail",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "f53bc723-3a8b-4f30-bb71-5774e89d1e90",
+            "timestamp": "2026-03-30T08:39:17.585060+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Technology",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        },
+        {
+            "event_id": "eed0fcab-8e0b-429f-80f1-469100127716",
+            "timestamp": "2026-03-30T08:39:17.584822+00:00",
+            "provider": "CloudDataset",
+            "user_identity": "system",
+            "action": "Data Breach",
+            "status": "SUCCESS",
+            "resource": "Government",
+            "role_assumed": "None",
+            "policy_name": "N/A",
+            "source_ip": "0.0.0.0",
+            "user_agent": "None",
+            "hour": 8.0,
+            "day_of_week": 0.0
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script>
+        function checkStatus() {
+            fetch('/api/status')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.status !== 'running') {
+                        location.reload();
+                    } else {
+                        setTimeout(checkStatus, 2000);
+                    }
+                });
+        }
+    </script>
+</head>
+<body class="dashboard-body" {% if loading %} onload="checkStatus()" {% endif %}>
+    <div class="grid-overlay"></div>
+    {% include 'partials/sidebar.html' %}
+
+    <main class="main-content">
+        {% if loading %}
+        <div class="loader-screen">
+            <h2 class="loader-title">Running Analysis</h2>
+            <p class="loader-sub">Please wait while forensic modules finish processing.</p>
+        </div>
+        {% elif data and data.status == 'completed' %}
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">VISUAL ANALYTICS</div>
+                    <h2 class="section-title">{{ section_title }}</h2>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ content_html | safe }}
+            </div>
+        </section>
+        {% else %}
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">STATUS</div>
+                    <h2 class="section-title">No analysis results available</h2>
+                </div>
+            </div>
+            <p class="mono-text no-results-text">Run analysis first to load this view.</p>
+            <form action="/run_analysis" method="POST">
+                <button type="submit" class="btn-rerun">Run Analysis Now</button>
+            </form>
+        </section>
+        {% endif %}
+    </main>
+
+    <script>
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    if (sidebarToggle) {
+        sidebarToggle.addEventListener('click', () => {
+            document.body.classList.toggle('sidebar-collapsed');
+        });
+    }
+    </script>
+</body>
+</html>

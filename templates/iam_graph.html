@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAM Graph — NexusSec</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script>
+        function checkStatus() {
+            fetch('/api/status')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.status !== 'running') {
+                        location.reload();
+                    } else {
+                        setTimeout(checkStatus, 2000);
+                    }
+                });
+        }
+    </script>
+</head>
+<body class="dashboard-body" {% if loading %} onload="checkStatus()" {% endif %}>
+    <div class="grid-overlay"></div>
+    {% include 'partials/sidebar.html' %}
+
+    <main class="main-content">
+        {% if loading %}
+        <div class="loader-screen">
+            <h2 class="loader-title">Generating IAM Graph</h2>
+            <p class="loader-sub">Building identity-to-role-to-resource relationship edges.</p>
+        </div>
+        {% elif data and data.status == 'completed' %}
+        <section class="section-panel graph-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">VISUAL ANALYTICS</div>
+                    <h2 class="section-title">IAM Relationship Graph</h2>
+                </div>
+                <div class="graph-legend">
+                    <span class="legend-dot legend-user"></span><span>Users</span>
+                    <span class="legend-dot legend-role"></span><span>Roles</span>
+                    <span class="legend-dot legend-resource"></span><span>Resources</span>
+                </div>
+            </div>
+            <div class="viz-panel">
+                {{ data.iam_graph_html | safe }}
+            </div>
+        </section>
+        {% else %}
+        <section class="section-panel timeline-section">
+            <div class="section-header">
+                <div>
+                    <div class="section-eyebrow">STATUS</div>
+                    <h2 class="section-title">No analysis results available</h2>
+                </div>
+            </div>
+            <p class="mono-text no-results-text">Run analysis first to view IAM graph visualization.</p>
+            <form action="/run_analysis" method="POST">
+                <button type="submit" class="btn-rerun">Run Analysis Now</button>
+            </form>
+        </section>
+        {% endif %}
+    </main>
+
+    <script>
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    if (sidebarToggle) {
+        sidebarToggle.addEventListener('click', () => {
+            document.body.classList.toggle('sidebar-collapsed');
+        });
+    }
+    </script>
+</body>
+</html>

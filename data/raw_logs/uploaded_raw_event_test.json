@@ -1,0 +1,1 @@
+{"eventTime": "2015-02-17T02:35:10Z", "eventName": "ConsoleLogin", "userIdentity": {"principalId": "rawuser"}, "sourceIPAddress": "9.9.9.9", "errorCode": "FailedAuthentication", "requestParameters": {"policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}}
