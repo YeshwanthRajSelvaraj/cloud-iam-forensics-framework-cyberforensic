@@ -1,5 +1,21 @@
 # Cloud IAM Forensics Framework (Cyber Forensic)
 
+## Local analysis workflow
+
+Use a virtual environment and synthetic event logs. From the project root run `python -m pip install -r requirements.txt`, then `python app.py`. Open [localhost:5000](http://127.0.0.1:5000/). Use the local interface to start analysis. Check [analysis status](http://127.0.0.1:5000/api/status) before opening the dashboard.
+
+```mermaid
+flowchart LR
+    A[Flask upload or analysis request] --> B[Background processing in app.py]
+    B --> C[Log normalization]
+    C --> D[Policy and graph analysis]
+    C --> E[Anomaly detection]
+    D --> F[Dashboard and reports]
+    E --> F
+```
+
+The included logs and example API strings are fixtures. Keep real logs, credentials, generated evidence and reports outside version control. Review [app.py](app.py) for the route handlers and [modules](modules) for the processing steps.
+
 A practical forensic analysis framework for cloud IAM activity.  
 This project ingests AWS, Azure, and GCP logs, normalizes security events, detects suspicious behavior, correlates threats, and presents actionable results through an interactive dashboard and downloadable reports.
 
