@@ -157,3 +157,7 @@ Add your preferred open-source license file (for example, MIT) before public dis
 ## Author
 
 Maintained by **Yeshwanth Raj Selvaraj**.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
